@@ -1,0 +1,1 @@
+# Strength-SMP-S4-v1.3
